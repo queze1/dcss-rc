@@ -340,11 +340,6 @@ local status = {
                 reason = "Sleep " .. (check_abil_pct(mons, "Sleep") or "buggy") .. "%, equip more Will?"
             },
             {
-                conditions = { check_abil_pct(mons, "Siren Song") ~= nil and check_abil_pct(mons, "Siren Song") > 5 },
-                tier = 2,
-                reason = "Siren Song " .. (check_abil_pct(mons, "Siren Song") or "buggy") .. "%, equip more Will?"
-            },
-            {
                 conditions = { check_abil_pct(mons, "Confuse") ~= nil and check_abil_pct(mons, "Confuse") > 5, not you.status("vitalised") },
                 tier = 2,
                 reason = "Confuse " .. (check_abil_pct(mons, "Confuse") or "buggy") .. "%, equip more Will?"
@@ -377,6 +372,16 @@ local status = {
                 tier = 2,
                 reason = "Dimension Anchor " ..
                     (check_abil_pct(mons, "Dimension Anchor") or "buggy") .. "%, equip more Will?"
+            },
+            {
+                conditions = { check_abil_pct(mons, "Siren Song") ~= nil and check_abil_pct(mons, "Siren Song") > 5 },
+                tier = 2,
+                reason = "Siren Song " .. (check_abil_pct(mons, "Siren Song") or "buggy") .. "%, equip more Will?"
+            },
+            {
+                conditions = { check_abil_pct(mons, "Cause Fear") ~= nil and check_abil_pct(mons, "Cause Fear") > 5 },
+                tier = 2,
+                reason = "Cause Fear " .. (check_abil_pct(mons, "Cause Fear") or "buggy") .. "%, equip more Will?"
             },
             {
                 conditions = { check_abil_pct(mons, "Oblivion Howl") ~= nil and check_abil_pct(mons, "Oblivion Howl") > 5 },
