@@ -16,6 +16,7 @@ function ready()
         crawl.sendkeys("m")
     end
 
+    AnnotateHell()
     AnnounceDamage()
     AutoExcludeSleepingUniques()
     AutoInscribe()
