@@ -170,6 +170,8 @@ macros += M > ===SafeDownstairs
 # Alt-. to wait until an enemy wakes up
 macros += M \{190} ===WaitUntilWake
 
+# ] to toggle exclusions on enemies
+macros += M ] ===ToggleEnemyExclusions
 
 ######################################################################
 #                        Custom Lua Functions                        #
