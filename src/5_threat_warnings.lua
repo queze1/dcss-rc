@@ -137,7 +137,6 @@ end
 function debug_mpr_current_threats()
     crawl.mpr("current_threats : ")
     for _, entry in ipairs(current_threats) do
-        local pos = {}
         pos1, pos2 = entry[1]:pos()
         crawl.mpr("name: " .. entry.name .. " pos(): " .. pos1 .. "," .. pos2)
     end
